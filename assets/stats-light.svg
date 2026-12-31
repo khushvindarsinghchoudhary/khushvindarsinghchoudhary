@@ -12,14 +12,14 @@
     <!-- Tile 1: Contributions -->
     <rect x="0" y="0" width="196" height="76" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
     <text x="16" y="22" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.1">CONTRIBUTIONS</text>
-    <text x="16" y="50" fill="#111113" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">124</text>
-    <text x="16" y="66" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">39 commits · 14 rev</text>
+    <text x="16" y="50" fill="#111113" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">125</text>
+    <text x="16" y="66" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">40 commits · 14 rev</text>
 
     <!-- Tile 2: Streak -->
     <rect x="212" y="0" width="196" height="76" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
     <text x="228" y="22" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.1">LONGEST STREAK</text>
-    <text x="228" y="50" fill="#111113" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">8d</text>
-    <text x="228" y="66" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">29 active days · 0d now</text>
+    <text x="228" y="50" fill="#111113" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">5d</text>
+    <text x="228" y="66" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">30 active days · 1d now</text>
 
     <!-- Tile 3: Open Source -->
     <rect x="424" y="0" width="196" height="76" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
@@ -90,6 +90,6 @@
     <rect x="758.1" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#e4e4e7"><title>Week 50: 0 contributions</title></rect>
     <rect x="773.6" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#e4e4e7"><title>Week 51: 0 contributions</title></rect>
     <rect x="789.1" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#e4e4e7"><title>Week 52: 0 contributions</title></rect>
-    <rect x="804.5" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#e4e4e7"><title>Week 53: 0 contributions</title></rect>
+    <rect x="804.5" y="48.0" width="11.5" height="8.0" rx="2.5" fill="#a1a1aa"><title>Week 53: 1 contributions</title></rect>
   </g>
 </svg>
