@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 30" width="880" height="30" role="img" aria-label="02 / SELECTED WORK">
+  <defs>
+    <linearGradient id="secRule_02_dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3f3f46" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#27272a" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="12.5" width="5" height="5" transform="rotate(45 4.5 15)" fill="#fafafa" />
+  <text x="18" y="19" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">02 / SELECTED WORK</text>
+  <line x1="185" y1="15" x2="730" y2="15" stroke="url(#secRule_02_dark)" stroke-width="1" />
+  <text x="876" y="19" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.2">6 FEATURED PROJECTS</text>
+</svg>

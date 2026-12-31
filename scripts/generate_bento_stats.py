@@ -239,24 +239,76 @@ def render_bento_svg(stats, palette, updated_label):
 """
 
 
+def render_oss_chart(oss_rows, palette, updated_label):
+    total_open = sum(d["open"] for _, d in oss_rows)
+    total_merged = sum(d["merged"] for _, d in oss_rows)
+    total_prs = max(total_open + total_merged, 1)
+    total_add = sum(d["additions"] for _, d in oss_rows)
+    total_del = sum(d["deletions"] for _, d in oss_rows)
+
+    row_h = 28
+    top_y = 66
+    height = top_y + len(oss_rows) * row_h + 18
+    max_repo_prs = max((d["open"] + d["merged"] for _, d in oss_rows), default=1)
+    bar_x = 312
+    bar_w_max = 398
+
+    rows_svg = []
+    for i, (repo, info) in enumerate(oss_rows):
+        y = top_y + i * row_h
+        cnt = info["open"] + info["merged"]
+        merged_w = (info["merged"] / max_repo_prs) * bar_w_max
+        open_w = (info["open"] / max_repo_prs) * bar_w_max
+        diff_text = f"+{info['additions']:,} / -{info['deletions']:,}"
+        meta_text = f"{cnt} PR{'s' if cnt != 1 else ''}"
+        rows_svg.append(
+            f'<g transform="translate(0, {y})">'
+            f'<text x="28" y="14" fill="{palette["text"]}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">{html.escape(repo)}</text>'
+            f'<rect x="{bar_x}" y="5" width="{bar_w_max}" height="10" rx="5" fill="{palette["bar_empty"]}" />'
+            + (f'<rect x="{bar_x}" y="5" width="{merged_w:.1f}" height="10" rx="5" fill="{palette["merged"]}" />' if merged_w > 0 else "")
+            + (f'<rect x="{bar_x + merged_w + (2 if merged_w > 0 else 0):.1f}" y="5" width="{max(0, open_w - (2 if merged_w > 0 else 0)):.1f}" height="10" rx="5" fill="{palette["open"]}" />' if open_w > 0 else "")
+            + f'<text x="726" y="14" fill="{palette["muted"]}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">{html.escape(meta_text)}</text>'
+            f'<text x="852" y="14" text-anchor="end" fill="{palette["dim"]}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">{html.escape(diff_text)}</text>'
+            f'</g>'
+        )
+
+    rows_joined = "\n  ".join(rows_svg)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 {height}" width="880" height="{height}" role="img" aria-label="Open Source PR Distribution for {html.escape(USERNAME)}">
+  <rect x="0.5" y="0.5" width="879" height="{height - 1}" rx="14" fill="{palette['bg']}" stroke="{palette['border']}" stroke-width="1" />
+
+  <!-- Top KPI strip -->
+  <circle cx="30" cy="26" r="3.2" fill="{palette['merged']}" />
+  <text x="41" y="30" fill="{palette['text']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">{total_merged} MERGED</text>
+
+  <circle cx="136" cy="26" r="3.2" fill="{palette['open']}" />
+  <text x="147" y="30" fill="{palette['text']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">{total_open} OPEN</text>
+
+  <text x="236" y="30" fill="{palette['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">{total_prs} TOTAL · +{total_add:,} / -{total_del:,} LINES</text>
+  <text x="852" y="30" text-anchor="end" fill="{palette['dim']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">UPDATED {html.escape(updated_label)}</text>
+  <line x1="24" y1="46" x2="856" y2="46" stroke="{palette['border']}" stroke-width="1" />
+
+  {rows_joined}
+</svg>
+"""
+
+
 def render_oss_block(oss_rows):
     total_open = sum(d["open"] for _, d in oss_rows)
     total_merged = sum(d["merged"] for _, d in oss_rows)
     total_prs = total_open + total_merged
-    total_add = sum(d["additions"] for _, d in oss_rows)
-    total_del = sum(d["deletions"] for _, d in oss_rows)
-    diff_encoded = f"%2B{total_add:,}%20%2F%20-{total_del:,}".replace(",", "%2C")
 
     lines = [
         "<!-- OSS-TRACKER:START -->",
-        "### Open-Source Contributions",
+        '<p align="center">',
+        '  <picture>',
+        '    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-chart-dark.svg" />',
+        '    <source media="(prefers-color-scheme: light)" srcset="./assets/oss-chart-light.svg" />',
+        '    <img src="./assets/oss-chart-dark.svg" alt="Open-Source Contributions Breakdown" width="100%" />',
+        '  </picture>',
+        '</p>',
         "",
-        '<p align="left">',
-        f'  <img src="https://img.shields.io/static/v1?label=TOTAL%20PRS&message={total_prs}&color=27272a&labelColor=09090b&style=flat-square&logo=github&logoColor=fafafa" alt="Total PRs" />',
-        f'  <img src="https://img.shields.io/static/v1?label=MERGED&message={total_merged}&color=065f46&labelColor=09090b&style=flat-square&logo=git&logoColor=a7f3d0" alt="Merged PRs" />',
-        f'  <img src="https://img.shields.io/static/v1?label=OPEN&message={total_open}&color=18181b&labelColor=09090b&style=flat-square&logo=github&logoColor=e4e4e7" alt="Open PRs" />',
-        f'  <img src="https://img.shields.io/static/v1?label=DIFF&message={diff_encoded}&color=18181b&labelColor=09090b&style=flat-square" alt="Lines Contributed" />',
-        "</p>",
+        "<details>",
+        f"<summary><sub><strong>Inspect all {total_prs} PRs across {len(oss_rows)} repositories</strong></sub></summary>",
         "",
         "| Repository | Open | Merged | Diff | Contributions |",
         "| :--- | :---: | :---: | :---: | :--- |",
@@ -272,11 +324,11 @@ def render_oss_block(oss_rows):
             if info["merged"]
             else "—"
         )
-        diff_cell = f"`+{info['additions']:,} / -{info['deletions']:,}`"
+        diff_cell = f"`+{info['additions']:,}/-{info['deletions']:,}`"
         note = REPO_NOTES.get(repo, "Open-source pull requests")
         lines.append(f"| [**{repo}**](https://github.com/{repo}) | {open_cell} | {merged_cell} | {diff_cell} | {note} |")
 
-    lines.append("<!-- OSS-TRACKER:END -->")
+    lines.extend(["", "</details>", "<!-- OSS-TRACKER:END -->"])
     return "\n".join(lines)
 
 
@@ -341,6 +393,8 @@ def main():
         "bar_low": "#3f3f46",
         "bar_mid": "#a1a1aa",
         "bar_high": "#fafafa",
+        "merged": "#10b981",
+        "open": "#e4e4e7",
     }
     light_palette = {
         "bg": "#f5f4f0",
@@ -354,6 +408,8 @@ def main():
         "bar_low": "#a1a1aa",
         "bar_mid": "#52525b",
         "bar_high": "#111113",
+        "merged": "#059669",
+        "open": "#27272a",
     }
 
     updated_label = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y · UTC").upper()
@@ -364,6 +420,10 @@ def main():
         f.write(render_bento_svg(stats, dark_palette, updated_label))
     with open(os.path.join(assets_dir, "stats-light.svg"), "w", encoding="utf-8") as f:
         f.write(render_bento_svg(stats, light_palette, updated_label))
+    with open(os.path.join(assets_dir, "oss-chart-dark.svg"), "w", encoding="utf-8") as f:
+        f.write(render_oss_chart(oss_rows, dark_palette, updated_label))
+    with open(os.path.join(assets_dir, "oss-chart-light.svg"), "w", encoding="utf-8") as f:
+        f.write(render_oss_chart(oss_rows, light_palette, updated_label))
 
     changed = update_readme_oss(os.path.join(ROOT, "README.md"), render_oss_block(oss_rows))
     print(f"Generated stats SVGs for {USERNAME}: {stats['total_contributions']} contribs, {oss_open} open / {oss_merged} merged OSS PRs (README updated: {changed})")
