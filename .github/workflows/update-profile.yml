@@ -1,0 +1,51 @@
+name: Update Profile Telemetry & Snake
+
+on:
+  schedule:
+    # Runs daily at 03:30 UTC (09:00 IST)
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate monochrome Bento stats SVGs & refresh OSS table
+        run: python3 scripts/generate_bento_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate monochrome contribution snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#fafafa&color_dots=#18181b,#27272a,#52525b,#a1a1aa,#fafafa
+            assets/snake-light.svg?palette=github-light&color_snake=#111113&color_dots=#e4e4e7,#d4d4d8,#a1a1aa,#52525b,#111113
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push updated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dark.svg assets/stats-light.svg assets/snake-dark.svg assets/snake-light.svg README.md
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update bento telemetry, OSS tracker & snake [skip ci]"
+            git push
+          fi

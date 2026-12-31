@@ -1,4 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 232" width="880" height="232" role="img" aria-label="Khushvindar Singh Choudhary — Software Engineer · AI, Systems and Web">
+  <style>
+    .ring-outer {
+      transform-origin: 0px 0px;
+      animation: orbit-cw 44s linear infinite;
+    }
+    .orbit-a {
+      transform-origin: 0px 0px;
+      animation: orbit-cw 30s linear infinite;
+    }
+    .orbit-b {
+      transform-origin: 0px 0px;
+      animation: orbit-ccw 38s linear infinite;
+    }
+    .node-pulse-1 {
+      animation: node-breathe 4.2s ease-in-out infinite;
+    }
+    .node-pulse-2 {
+      animation: node-breathe 5.1s ease-in-out 1.2s infinite;
+    }
+    .node-pulse-3 {
+      animation: node-breathe 4.6s ease-in-out 2.4s infinite;
+    }
+    .status-dot {
+      animation: dot-blink 3.2s ease-in-out infinite;
+    }
+    @keyframes orbit-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbit-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes node-breathe {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes dot-blink {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ring-outer, .orbit-a, .orbit-b, .node-pulse-1, .node-pulse-2, .node-pulse-3, .status-dot {
+        animation: none;
+      }
+    }
+  </style>
+
   <defs>
     <pattern id="dotGridLight" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="0.9" fill="#0f0f14" fill-opacity="0.08" />
@@ -16,17 +64,30 @@
   <rect x="1" y="1" width="878" height="230" rx="13.5" fill="url(#boneGlow)" />
 
   <!-- Top Editorial Spec Bar -->
-  <circle cx="34" cy="24" r="3" fill="#111113" />
-  <text x="46" y="28" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.6">SOFTWARE ENGINEER · AI, SYSTEMS &amp; WEB</text>
-  <text x="846" y="28" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.2">@KHUSHVINDARJAT · PUNE, IN</text>
+  <circle class="status-dot" cx="34" cy="24" r="3" fill="#111113" />
+  <text x="46" y="28" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.4">SOFTWARE ENGINEER · AI, SYSTEMS &amp; WEB</text>
+  <text x="846" y="28" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.0">@KHUSHVINDARSINGHCHOUDHARY · PUNE, IN</text>
   <line x1="28" y1="44" x2="852" y2="44" stroke="#d4d4d8" stroke-opacity="0.85" stroke-width="1" />
 
-  <!-- Right-side Monochrome Particle Sculpture / Orbital Rings -->
+  <!-- Right-side Animated Monochrome Particle Sculpture / Orbital Rings -->
   <g transform="translate(744, 134)" opacity="0.95">
-    <circle cx="0" cy="0" r="70" fill="none" stroke="#d4d4d8" stroke-width="1" stroke-dasharray="3 4" />
+    <g class="ring-outer">
+      <circle cx="0" cy="0" r="70" fill="none" stroke="#d4d4d8" stroke-width="1" stroke-dasharray="3 5" />
+      <circle cx="70" cy="0" r="1.9" fill="#52525b" />
+      <circle cx="-70" cy="0" r="1.4" fill="#a1a1aa" />
+    </g>
+
     <circle cx="0" cy="0" r="50" fill="none" stroke="#a1a1aa" stroke-width="0.9" />
-    <ellipse cx="0" cy="0" rx="64" ry="24" transform="rotate(-24)" fill="none" stroke="#d4d4d8" stroke-width="0.9" />
-    <ellipse cx="0" cy="0" rx="64" ry="24" transform="rotate(32)" fill="none" stroke="#d4d4d8" stroke-width="0.9" />
+
+    <g class="orbit-a">
+      <ellipse cx="0" cy="0" rx="64" ry="24" transform="rotate(-24)" fill="none" stroke="#d4d4d8" stroke-width="0.9" />
+      <circle cx="58.4" cy="-26" r="1.6" fill="#27272a" />
+    </g>
+
+    <g class="orbit-b">
+      <ellipse cx="0" cy="0" rx="64" ry="24" transform="rotate(32)" fill="none" stroke="#d4d4d8" stroke-width="0.9" />
+      <circle cx="-54.3" cy="-33.9" r="1.5" fill="#71717a" />
+    </g>
 
     <!-- Constellation Connections -->
     <g stroke="#71717a" stroke-width="0.8" stroke-opacity="0.45">
@@ -47,13 +108,13 @@
     </g>
 
     <!-- Particle Nodes -->
-    <circle cx="0" cy="0" r="3.5" fill="#111113" />
-    <circle cx="-38" cy="-22" r="2.3" fill="#27272a" />
-    <circle cx="-10" cy="-36" r="2.6" fill="#111113" />
-    <circle cx="26" cy="-28" r="2.1" fill="#52525b" />
-    <circle cx="42" cy="6" r="2.5" fill="#27272a" />
-    <circle cx="14" cy="34" r="2.2" fill="#52525b" />
-    <circle cx="-24" cy="30" r="2.4" fill="#27272a" />
+    <circle cx="0" cy="0" r="3.6" fill="#111113" />
+    <circle class="node-pulse-1" cx="-38" cy="-22" r="2.3" fill="#27272a" />
+    <circle class="node-pulse-2" cx="-10" cy="-36" r="2.6" fill="#111113" />
+    <circle class="node-pulse-3" cx="26" cy="-28" r="2.1" fill="#52525b" />
+    <circle class="node-pulse-2" cx="42" cy="6" r="2.5" fill="#27272a" />
+    <circle class="node-pulse-1" cx="14" cy="34" r="2.2" fill="#52525b" />
+    <circle class="node-pulse-3" cx="-24" cy="30" r="2.4" fill="#27272a" />
     <circle cx="-54" cy="10" r="1.5" fill="#71717a" />
     <circle cx="54" cy="-18" r="1.5" fill="#71717a" />
     <circle cx="8" cy="-54" r="1.5" fill="#71717a" />

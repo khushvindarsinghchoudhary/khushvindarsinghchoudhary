@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="GitHub Activity Bento Dashboard for khushvindarsinghchoudhary">
+  <rect x="0.5" y="0.5" width="879" height="235" rx="14" fill="#09090b" stroke="#27272a" stroke-width="1" />
+
+  <!-- Header Strip -->
+  <circle cx="30" cy="24" r="3" fill="#fafafa" />
+  <text x="42" y="28" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.4">TELEMETRY · PAST 12 MONTHS</text>
+  <text x="850" y="28" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">UPDATED 31 DEC 2026 · UTC</text>
+  <line x1="24" y1="42" x2="856" y2="42" stroke="#27272a" stroke-width="1" />
+
+  <!-- 4 Bento Metric Tiles -->
+  <g transform="translate(24, 56)">
+    <!-- Tile 1: Contributions -->
+    <rect x="0" y="0" width="196" height="76" rx="10" fill="#111114" stroke="#27272a" stroke-width="1" />
+    <text x="16" y="22" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.1">CONTRIBUTIONS</text>
+    <text x="16" y="50" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">124</text>
+    <text x="16" y="66" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">39 commits · 14 rev</text>
+
+    <!-- Tile 2: Streak -->
+    <rect x="212" y="0" width="196" height="76" rx="10" fill="#111114" stroke="#27272a" stroke-width="1" />
+    <text x="228" y="22" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.1">LONGEST STREAK</text>
+    <text x="228" y="50" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">8d</text>
+    <text x="228" y="66" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">29 active days · 0d now</text>
+
+    <!-- Tile 3: Open Source -->
+    <rect x="424" y="0" width="196" height="76" rx="10" fill="#111114" stroke="#27272a" stroke-width="1" />
+    <text x="440" y="22" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.1">OPEN-SOURCE PRS</text>
+    <text x="440" y="50" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">20</text>
+    <text x="440" y="66" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">10 merged · 10 open</text>
+
+    <!-- Tile 4: Repositories -->
+    <rect x="636" y="0" width="196" height="76" rx="10" fill="#111114" stroke="#27272a" stroke-width="1" />
+    <text x="652" y="22" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.1">PUBLIC REPOS</text>
+    <text x="652" y="50" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700">24</text>
+    <text x="652" y="66" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">12 original · 0 stars</text>
+  </g>
+
+  <!-- Weekly Cadence Sparkline -->
+  <text x="32" y="156" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.1">WEEKLY CADENCE (53 WEEKS)</text>
+  <text x="848" y="156" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">PEAK 65 / WK</text>
+  <g transform="translate(32, 166)">
+    <rect x="0.0" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 1: 0 contributions</title></rect>
+    <rect x="15.5" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 2: 0 contributions</title></rect>
+    <rect x="30.9" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 3: 0 contributions</title></rect>
+    <rect x="46.4" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 4: 0 contributions</title></rect>
+    <rect x="61.9" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 5: 0 contributions</title></rect>
+    <rect x="77.4" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 6: 0 contributions</title></rect>
+    <rect x="92.8" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 7: 0 contributions</title></rect>
+    <rect x="108.3" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 8: 0 contributions</title></rect>
+    <rect x="123.8" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 9: 0 contributions</title></rect>
+    <rect x="139.2" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 10: 0 contributions</title></rect>
+    <rect x="154.7" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 11: 0 contributions</title></rect>
+    <rect x="170.2" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 12: 0 contributions</title></rect>
+    <rect x="185.7" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 13: 0 contributions</title></rect>
+    <rect x="201.1" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 14: 0 contributions</title></rect>
+    <rect x="216.6" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 15: 0 contributions</title></rect>
+    <rect x="232.1" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 16: 0 contributions</title></rect>
+    <rect x="247.5" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 17: 0 contributions</title></rect>
+    <rect x="263.0" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 18: 0 contributions</title></rect>
+    <rect x="278.5" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 19: 0 contributions</title></rect>
+    <rect x="294.0" y="48.0" width="11.5" height="8.0" rx="2.5" fill="#3f3f46"><title>Week 20: 1 contributions</title></rect>
+    <rect x="309.4" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 21: 0 contributions</title></rect>
+    <rect x="324.9" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 22: 0 contributions</title></rect>
+    <rect x="340.4" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 23: 0 contributions</title></rect>
+    <rect x="355.8" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 24: 0 contributions</title></rect>
+    <rect x="371.3" y="42.1" width="11.5" height="13.9" rx="2.5" fill="#3f3f46"><title>Week 25: 4 contributions</title></rect>
+    <rect x="386.8" y="44.0" width="11.5" height="12.0" rx="2.5" fill="#3f3f46"><title>Week 26: 3 contributions</title></rect>
+    <rect x="402.3" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 27: 0 contributions</title></rect>
+    <rect x="417.7" y="0.0" width="11.5" height="56.0" rx="2.5" fill="#fafafa"><title>Week 28: 65 contributions</title></rect>
+    <rect x="433.2" y="42.1" width="11.5" height="13.9" rx="2.5" fill="#3f3f46"><title>Week 29: 4 contributions</title></rect>
+    <rect x="448.7" y="48.0" width="11.5" height="8.0" rx="2.5" fill="#3f3f46"><title>Week 30: 1 contributions</title></rect>
+    <rect x="464.2" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 31: 0 contributions</title></rect>
+    <rect x="479.6" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 32: 0 contributions</title></rect>
+    <rect x="495.1" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 33: 0 contributions</title></rect>
+    <rect x="510.6" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 34: 0 contributions</title></rect>
+    <rect x="526.0" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 35: 0 contributions</title></rect>
+    <rect x="541.5" y="42.1" width="11.5" height="13.9" rx="2.5" fill="#3f3f46"><title>Week 36: 4 contributions</title></rect>
+    <rect x="557.0" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 37: 0 contributions</title></rect>
+    <rect x="572.5" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 38: 0 contributions</title></rect>
+    <rect x="587.9" y="44.0" width="11.5" height="12.0" rx="2.5" fill="#3f3f46"><title>Week 39: 3 contributions</title></rect>
+    <rect x="603.4" y="46.2" width="11.5" height="9.8" rx="2.5" fill="#3f3f46"><title>Week 40: 2 contributions</title></rect>
+    <rect x="618.9" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 41: 0 contributions</title></rect>
+    <rect x="634.3" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 42: 0 contributions</title></rect>
+    <rect x="649.8" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 43: 0 contributions</title></rect>
+    <rect x="665.3" y="39.0" width="11.5" height="17.0" rx="2.5" fill="#3f3f46"><title>Week 44: 6 contributions</title></rect>
+    <rect x="680.8" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 45: 0 contributions</title></rect>
+    <rect x="696.2" y="31.9" width="11.5" height="24.1" rx="2.5" fill="#a1a1aa"><title>Week 46: 12 contributions</title></rect>
+    <rect x="711.7" y="36.4" width="11.5" height="19.6" rx="2.5" fill="#3f3f46"><title>Week 47: 8 contributions</title></rect>
+    <rect x="727.2" y="42.1" width="11.5" height="13.9" rx="2.5" fill="#3f3f46"><title>Week 48: 4 contributions</title></rect>
+    <rect x="742.6" y="37.6" width="11.5" height="18.4" rx="2.5" fill="#3f3f46"><title>Week 49: 7 contributions</title></rect>
+    <rect x="758.1" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 50: 0 contributions</title></rect>
+    <rect x="773.6" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 51: 0 contributions</title></rect>
+    <rect x="789.1" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 52: 0 contributions</title></rect>
+    <rect x="804.5" y="53.0" width="11.5" height="3.0" rx="2.5" fill="#18181b"><title>Week 53: 0 contributions</title></rect>
+  </g>
+</svg>

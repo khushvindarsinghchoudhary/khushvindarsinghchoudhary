@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="KS Monogram Avatar">
+  <defs>
+    <pattern id="avatarDots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1.4" fill="#ffffff" fill-opacity="0.065" />
+    </pattern>
+    <radialGradient id="avatarGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.025" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#09090b" />
+  <rect width="1024" height="1024" fill="url(#avatarDots)" />
+  <rect width="1024" height="1024" fill="url(#avatarGlow)" />
+
+  <!-- Subtle Orbital Sculpture Geometry -->
+  <g transform="translate(512, 512)">
+    <circle cx="0" cy="0" r="392" fill="none" stroke="#27272a" stroke-width="2" stroke-dasharray="8 14" />
+    <circle cx="0" cy="0" r="312" fill="none" stroke="#3f3f46" stroke-width="1.5" />
+    <ellipse cx="0" cy="0" rx="372" ry="138" transform="rotate(-28)" fill="none" stroke="#27272a" stroke-width="2" />
+    <ellipse cx="0" cy="0" rx="372" ry="138" transform="rotate(34)" fill="none" stroke="#27272a" stroke-width="2" />
+
+    <!-- Subtle Ambient Particle Nodes on Orbits -->
+    <circle cx="-300" cy="-168" r="9" fill="#fafafa" />
+    <circle cx="294" cy="-102" r="6" fill="#a1a1aa" />
+    <circle cx="222" cy="240" r="8" fill="#e4e4e7" />
+    <circle cx="-214" cy="232" r="5" fill="#71717a" />
+    <circle cx="28" cy="-312" r="7" fill="#d4d4d8" />
+    <circle cx="-38" cy="390" r="6" fill="#71717a" />
+    <circle cx="386" cy="48" r="5" fill="#52525b" />
+    <circle cx="-390" cy="-32" r="5" fill="#52525b" />
+  </g>
+
+  <!-- Minimal KS Monogram -->
+  <text x="512" y="592" text-anchor="middle" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="318" font-weight="700" letter-spacing="-14">KS</text>
+  <line x1="444" y1="646" x2="580" y2="646" stroke="#fafafa" stroke-opacity="0.32" stroke-width="3" />
+</svg>

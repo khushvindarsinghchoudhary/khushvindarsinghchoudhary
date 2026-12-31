@@ -26,7 +26,7 @@
   <a href="mailto:khushvindarjat@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-khushvindarjat%40gmail.com-18181b?style=flat-square&labelColor=09090b&logo=gmail&logoColor=fafafa" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=khushvindarjat&label=PROFILE+VIEWS&color=18181b&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=khushvindarsinghchoudhary&label=PROFILE+VIEWS&color=18181b&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
@@ -50,12 +50,12 @@ I build local-first AI developer tools, explore systems and Git internals from f
 
 | Project | Focus | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Perplexity Explorer** | In-browser DistilGPT-2 (`q8`) via Transformers.js & ONNX WebAssembly with token surprise heatmaps & Plotly charts | `JavaScript` `ONNX` `Plotly` | [Live](https://perplexity-explorer-murex.vercel.app) · [Code](https://github.com/khushvindarjat/perplexity-explorer) |
-| **Groq Inference Lab** | Real-time SSE streaming LLM lab exposing TTFT, TPS, quota telemetry & heuristic prompt pattern analysis | `JavaScript` `SSE` `Groq API` | [Live](https://groq-playground-beta.vercel.app) · [Code](https://github.com/khushvindarjat/groq-playground) |
-| **LatentStudio** | Zero-build subword tokenizer, client-side PCA 3D latent space & semantic cluster tracer | `JavaScript` `PCA` `Plotly` | [Live](https://llm-pipeline-explorer-sable.vercel.app) · [Code](https://github.com/khushvindarjat/llm-pipeline-explorer) |
-| **Coderoller** | 20-route multi-page Vite + Tailwind CSS v4 + Chart.js interface for a local-first coding time tracker | `Vite` `Tailwind v4` `Chart.js` | [Live](https://code-roller-website.vercel.app) · [Code](https://github.com/khushvindarjat/code-roller-website) |
-| **Monochrome Portfolio** | React 19 + Vite SSR developer portfolio with interactive 3D particle canvas & Obsidian Skill Graph | `React` `Vite` `Canvas` | [Live](https://khush-porfolio.vercel.app) · [Code](https://github.com/khushvindarjat/khush-porfolio) |
-| **File Manager CLI** | Zero-dependency Python 3 terminal utility wrapping recursive directory traversal and guarded CRUD handlers | `Python 3` `pathlib` `os` | [Code](https://github.com/khushvindarjat/File_handling) |
+| **Perplexity Explorer** | In-browser DistilGPT-2 (`q8`) via Transformers.js & ONNX WebAssembly with token surprise heatmaps & Plotly charts | `JavaScript` `ONNX` `Plotly` | [Live](https://perplexity-explorer-murex.vercel.app) · [Code](https://github.com/khushvindarsinghchoudhary/perplexity-explorer) |
+| **Groq Inference Lab** | Real-time SSE streaming LLM lab exposing TTFT, TPS, quota telemetry & heuristic prompt pattern analysis | `JavaScript` `SSE` `Groq API` | [Live](https://groq-playground-beta.vercel.app) · [Code](https://github.com/khushvindarsinghchoudhary/groq-playground) |
+| **LatentStudio** | Zero-build subword tokenizer, client-side PCA 3D latent space & semantic cluster tracer | `JavaScript` `PCA` `Plotly` | [Live](https://llm-pipeline-explorer-sable.vercel.app) · [Code](https://github.com/khushvindarsinghchoudhary/llm-pipeline-explorer) |
+| **Coderoller** | 20-route multi-page Vite + Tailwind CSS v4 + Chart.js interface for a local-first coding time tracker | `Vite` `Tailwind v4` `Chart.js` | [Live](https://code-roller-website.vercel.app) · [Code](https://github.com/khushvindarsinghchoudhary/code-roller-website) |
+| **Monochrome Portfolio** | React 19 + Vite SSR developer portfolio with interactive 3D particle canvas & Obsidian Skill Graph | `React` `Vite` `Canvas` | [Live](https://khush-porfolio.vercel.app) · [Code](https://github.com/khushvindarsinghchoudhary/khush-porfolio) |
+| **File Manager CLI** | Zero-dependency Python 3 terminal utility wrapping recursive directory traversal and guarded CRUD handlers | `Python 3` `pathlib` `os` | [Code](https://github.com/khushvindarsinghchoudhary/File_handling) |
 
 ---
 
@@ -73,16 +73,38 @@ I build local-first AI developer tools, explore systems and Git internals from f
 
 | Repository | Open | Merged | Diff | Contributions |
 | :--- | :---: | :---: | :---: | :--- |
-| [**S-AI-Projects/write-yourself-a-git**](https://github.com/S-AI-Projects/write-yourself-a-git) | [10](https://github.com/S-AI-Projects/write-yourself-a-git/pulls?q=is%3Apr+author%3Akhushvindarjat+is%3Aopen) | — | `+579 / -28` | Git internals in literate Org-mode Python & Bash parity tests (`#63`–`#72`) |
-| [**tushaar-05/flowpilot**](https://github.com/tushaar-05/flowpilot) | — | [6](https://github.com/tushaar-05/flowpilot/pulls?q=is%3Apr+author%3Akhushvindarjat+is%3Amerged) | `+182 / -69` | Auth hashing, search bar, pagination trap & calendar UI fixes |
-| [**Antidoteprashant/Project-_Archon**](https://github.com/Antidoteprashant/Project-_Archon) | — | [2](https://github.com/Antidoteprashant/Project-_Archon/pulls?q=is%3Apr+author%3Akhushvindarjat+is%3Amerged) | `+69 / -11` | Navigation bar & registration layout fixes |
-| [**kartikktripathi/NovaStudios**](https://github.com/kartikktripathi/NovaStudios) | — | [1](https://github.com/kartikktripathi/NovaStudios/pulls?q=is%3Apr+author%3Akhushvindarjat+is%3Amerged) | `+151 / -87` | Floating Back-to-Top component & navigation UX |
-| [**avomaly/drake-site**](https://github.com/avomaly/drake-site) | — | [1](https://github.com/avomaly/drake-site/pulls?q=is%3Apr+author%3Akhushvindarjat+is%3Amerged) | `+30 / -38` | Album artwork assets & hover transparency styling |
+| [**S-AI-Projects/write-yourself-a-git**](https://github.com/S-AI-Projects/write-yourself-a-git) | [10](https://github.com/S-AI-Projects/write-yourself-a-git/pulls?q=is%3Apr+author%3Akhushvindarsinghchoudhary+is%3Aopen) | — | `+579 / -28` | Git internals in literate Org-mode Python & Bash parity tests (`#63`–`#72`) |
+| [**tushaar-05/flowpilot**](https://github.com/tushaar-05/flowpilot) | — | [6](https://github.com/tushaar-05/flowpilot/pulls?q=is%3Apr+author%3Akhushvindarsinghchoudhary+is%3Amerged) | `+182 / -69` | Auth hashing, search bar, pagination trap & calendar UI fixes |
+| [**Antidoteprashant/Project-_Archon**](https://github.com/Antidoteprashant/Project-_Archon) | — | [2](https://github.com/Antidoteprashant/Project-_Archon/pulls?q=is%3Apr+author%3Akhushvindarsinghchoudhary+is%3Amerged) | `+69 / -11` | Navigation bar & registration layout fixes |
+| [**avomaly/drake-site**](https://github.com/avomaly/drake-site) | — | [1](https://github.com/avomaly/drake-site/pulls?q=is%3Apr+author%3Akhushvindarsinghchoudhary+is%3Amerged) | `+30 / -38` | Album artwork assets & hover transparency styling |
+| [**kartikktripathi/NovaStudios**](https://github.com/kartikktripathi/NovaStudios) | — | [1](https://github.com/kartikktripathi/NovaStudios/pulls?q=is%3Apr+author%3Akhushvindarsinghchoudhary+is%3Amerged) | `+151 / -87` | Floating Back-to-Top component & navigation UX |
 <!-- OSS-TRACKER:END -->
 
 ---
 
-<sub>04 / STACK</sub>
+<sub>04 / TELEMETRY</sub>
+
+### Activity & Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-dark.svg" alt="GitHub Activity Bento Dashboard" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img src="./assets/snake-dark.svg" alt="Monochrome Contribution Snake" width="100%" />
+  </picture>
+</p>
+
+---
+
+<sub>05 / STACK</sub>
 
 ### Core Technologies
 
