@@ -4,7 +4,7 @@
   <!-- Header Strip -->
   <circle cx="30" cy="24" r="3" fill="#111113" />
   <text x="42" y="28" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.4">TELEMETRY · PAST 12 MONTHS</text>
-  <text x="850" y="28" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">UPDATED 31 DEC 2026 · UTC</text>
+  <text x="850" y="28" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">UPDATED 01 JAN 2027 · UTC</text>
   <line x1="24" y1="42" x2="856" y2="42" stroke="#d4d4d8" stroke-width="1" />
 
   <!-- 4 Bento Metric Tiles -->
